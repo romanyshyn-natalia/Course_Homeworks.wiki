@@ -36,7 +36,7 @@
 Недоліки: довго виконується для великої кількості пацієнтів.
 
 ## Діаграма класу для наступної реалізації необхідної структури даних:
-![based on Data Structures and Algorithms Using Python – R. Necaise](https://github.com/romanyshyn-natalia/Course_Homeworks/blob/master/docs/data_struct.png)
+![](https://github.com/romanyshyn-natalia/Course_Homeworks/blob/master/docs/datastruct_diagram.png)
 Based on Data Structures and Algorithms Using Python – R. Necaise
 
 ## Діаграма класу для наступної реалізації абстрактного типу даних:
