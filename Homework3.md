@@ -35,6 +35,9 @@
 Якщо відповідної інформації за іменованим закінченням для певного пацієнта у медичній карті не було знайдено - повертати пустий список для заданого ключа.
 Недоліки: довго виконується для великої кількості пацієнтів.
 
+### Приклад використання ADT:
+Приклад можна переглянути тут: [приклад використання](https://github.com/romanyshyn-natalia/Course_Homeworks/blob/master/examples/usage_adt_example.py) й результат [отриманий пацієнт](https://github.com/romanyshyn-natalia/Course_Homeworks/blob/master/examples/patient1.json) на базі медичних карток, що знаходяться [тут](https://github.com/romanyshyn-natalia/Course_Homeworks/tree/master/docs).
+
 ## Діаграма класу для наступної реалізації необхідної структури даних:
 ![](https://github.com/romanyshyn-natalia/Course_Homeworks/blob/master/docs/datastruct_diagram.png)
 Based on Data Structures and Algorithms Using Python – R. Necaise
