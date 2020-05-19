@@ -22,7 +22,8 @@
 
 ## Оформлення документації по розробленому програмному забезпеченню:
 Html [файл](https://github.com/romanyshyn-natalia/Course_Homeworks/blob/master/docs/html/index.html) з документацією.
-## Відео презентації виконаного циклу домашніх завдань, доступна за [посиланням](https://www.youtube.com/watch?v=eiuQJZPa_Cg&rel=0&utm_source=broadcast&utm_medium=email&utm_campaign=Transactional-Publish-success).
+## Відео презентації виконаного циклу домашніх завдань:
+Відео доступне за [посиланням](https://www.youtube.com/watch?v=eiuQJZPa_Cg&rel=0&utm_source=broadcast&utm_medium=email&utm_campaign=Transactional-Publish-success).
 
 # Висновки:
 Перш за все, хочу зауважити, що мені частково вдалось досягнути поставленої мети під час виконання домашнього завдання. 
